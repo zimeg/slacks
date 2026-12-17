@@ -1,0 +1,45 @@
+{
+  "nodes": {
+    "nixpkgs": {
+      "locked": {
+        "lastModified": 1797460341,
+        "narHash": "sha256-NxW4dvb9hbBje56jymYsBWiG0ychvcbDJknuLDnO7zE=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "python-slack-sdk": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1770761083,
+        "narHash": "sha256-laGYC53w7MwwkOkZnxornR/0PGTaTlLuzPBDGEGE4xU=",
+        "owner": "slackapi",
+        "repo": "python-slack-sdk",
+        "rev": "8b0bd0b50128acb2da1b766d0a74d1897d173f7b",
+        "type": "github"
+      },
+      "original": {
+        "owner": "slackapi",
+        "ref": "v3.40.0",
+        "repo": "python-slack-sdk",
+        "type": "github"
+      }
+    },
+    "root": {
+      "inputs": {
+        "nixpkgs": "nixpkgs",
+        "python-slack-sdk": "python-slack-sdk"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}
